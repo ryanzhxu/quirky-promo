@@ -1,0 +1,163 @@
+{
+  "brand": "Quirky",
+  "site": "https://quirky.gg",
+  "platform": "threads",
+  "locale": "yue-HK",
+  "note": "HK written Cantonese (口語), casual register with natural EN code-mixing. Adaptations, not translations.",
+  "publishPolicy": "DRAFT_ONLY — never publish or schedule without the owner's explicit approval of each post.",
+  "posts": [
+    {
+      "id": "hub",
+      "order": 1,
+      "title": "Quirky Hub",
+      "body": "做咗八個小遊戲，因為我自己玩大 game 玩到一半就放棄。\n\n估機場、估天際線、估股票圖、睇今日星座，仲有個節奏遊戲我戒唔到。\n一條 streak 打通晒。\nquirky.gg\n\n邊個你聽朝真係會撳入去玩？",
+      "topicTag": "每日遊戲",
+      "clip": "clips/hub.mp4"
+    },
+    {
+      "id": "greatcircle",
+      "order": 2,
+      "title": "Great Circle",
+      "body": "今日個機場我估咗四次先中，我仲成日搭飛機，有啲丟架。\n\n得一個距離同一個方位，冇第二樣提示。個地球儀跟住你每次估轉 ✈️\nquirky.gg/apps/greatcircle\n\n有邊個機場代號係你一睇就認得？點解你會記得佢？",
+      "topicTag": "地理",
+      "clip": "clips/greatcircle.mp4"
+    },
+    {
+      "id": "skyline",
+      "order": 3,
+      "title": "Skyline",
+      "body": "估咗三次先中，而我真係去過嗰個城市。\n\n淨係得個剪影，估佢係邊度。唔識就有距離提示 🌆\nquirky.gg/apps/skyline\n\n邊個城市嘅天際線你一眼認得出？係咩嘢出賣咗佢？",
+      "topicTag": "地理",
+      "clip": "clips/skyline.mp4"
+    },
+    {
+      "id": "tickertape",
+      "order": 4,
+      "title": "Ticker Tape",
+      "body": "淨係睇條股價圖就估到邊間公司，我一開始都唔信。\n\n估錯就漏一個提示：行業 → 市值 → 總部 → 開頭字母。純粹好玩，唔係投資建議 📈\nquirky.gg/apps/tickertape\n\n有邊隻股嘅圖你閉埋眼都認得？我覺得 Tesla 條線真係癲。",
+      "topicTag": "股票",
+      "clip": "clips/tickertape.mp4"
+    },
+    {
+      "id": "cosmic",
+      "order": 5,
+      "title": "Cosmic",
+      "body": "一個唔會將你出生資料傳去任何地方嘅星盤 app，成個盤喺你部機度計 🌙\n\n太陽月亮上升，加埋每日運程。\nquirky.gg/apps/cosmic\n\n你上升係咩？佢講嘅似唔似你？我個真係唔似。",
+      "topicTag": "星座",
+      "clip": "clips/cosmic.mp4"
+    },
+    {
+      "id": "pulse",
+      "order": 6,
+      "title": "Pulse",
+      "body": "今日喺呢個嘢度用咗大概四十分鐘，最高都係得 84 ⚡\n\n一下 tap，一個圈，撳啱個位就繼續連落去。\nquirky.gg/apps/pulse\n\n破到 84 就話我知你幾多 — 我想知係我唔得，定個 game 真係難。",
+      "topicTag": "音樂遊戲",
+      "clip": "clips/pulse.mp4"
+    },
+    {
+      "id": "fire",
+      "order": 7,
+      "title": "FIRE Lab",
+      "body": "入咗自己啲真數字落去，佢話 41 歲。我睇完唔係太開心。\n\n儲蓄、開支、回報率，跟住睇複利慢慢幫你做嘢 🔥 咩貨幣都得，啲數唔會離開你部機。\nquirky.gg/apps/fire\n\n佢畀咗你幾多歲？比你自己估嘅早定遲？",
+      "topicTag": "理財",
+      "clip": "clips/fire.mp4"
+    },
+    {
+      "id": "vibecheck",
+      "order": 8,
+      "title": "Vibe Check",
+      "body": "六十秒，佢就話你係邊種 aesthetic。佢話我係「quiet luxury」，呃人嘅 ✨\n\n做完有張卡畀你擷圖。\nquirky.gg/apps/quiz\n\n貼你個結果出嚟 — 我想睇下佢可以錯得幾離譜。",
+      "topicTag": "心理測驗",
+      "clip": "clips/vibecheck.mp4"
+    },
+    {
+      "id": "glowup",
+      "order": 9,
+      "title": "Glow-Up Studio",
+      "body": "佢會睇你張自拍嘅對稱同比例，再畀一個建議。張相由頭到尾都冇離開過你部機 🪞\n\n唔使上傳，唔使登記，咩都唔會存低。\nquirky.gg/apps/glowup\n\n老實問：你會唔會俾一個 app 幫你張臉打分？我自己都諗咗好耐先做。",
+      "topicTag": "美容",
+      "clip": "clips/glowup.mp4"
+    },
+    {
+      "id": "connections",
+      "order": 10,
+      "title": "Connections",
+      "body": "十六個字，分成四組，每組有個共通點。\n\n衰咗四次就玩完，同大家玩開嗰隻一樣嘅玩法，不過呢個有齊廣東話版。\nquirky.gg/apps/connections\n\n你跌咗入邊個陷阱度，估錯到明明係啱嘅一組？",
+      "topicTag": "文字遊戲",
+      "clip": "clips-yue/connections.mp4"
+    },
+    {
+      "id": "rankle",
+      "order": 11,
+      "title": "Rankle",
+      "body": "十個回合，全部真實數字。人口、山高、卡路里、票房，估邊個大啲。\n\n我十個中八個，衰咗喺卡路里嗰回合，真係估唔到。\nquirky.gg/apps/rankle\n\n你覺得自己邊個範疇會叻啲？",
+      "topicTag": "常識遊戲",
+      "clip": "clips-yue/rankle.mp4"
+    },
+    {
+      "id": "plottwist",
+      "order": 12,
+      "title": "Plot Twist",
+      "body": "一套戲，全部用 emoji 講。六次機會，估錯就多個 emoji。\n\n今日嗰條我要估到第四個 emoji 先估到，見到答案果陣覺得自己好戇。\nquirky.gg/apps/plottwist\n\n邊套戲你淨係睇一個 emoji 就即刻認得出嚟？",
+      "topicTag": "電影",
+      "clip": "clips-yue/plottwist.mp4"
+    },
+    {
+      "id": "babel",
+      "order": 13,
+      "title": "Babel",
+      "body": "一句真實語言，六次機會，有字體、語系、地區提示。\n\n成六十幾種語言擺喺度揀，由巴斯克話到世界語都有，玩之前我仲唔知巴斯克話係咩嚟。\nquirky.gg/apps/babel\n\n邊種語言你聽把聲就即刻認得出嚟？",
+      "topicTag": "語言",
+      "clip": "clips-yue/babel.mp4"
+    },
+    {
+      "id": "weeks",
+      "order": 14,
+      "title": "Life in Weeks",
+      "body": "入你生日，睇你成世人變成一個個星期嘅方格，用咗幾多，剩返幾多。\n\n我睇到自己仲有幾多個夏天，睇完要停一停先。\nquirky.gg/apps/weeks\n\n睇完個 grid，你諗到咩？",
+      "topicTag": "人生",
+      "clip": "clips-yue/weeks.mp4"
+    },
+    {
+      "id": "split",
+      "order": 15,
+      "title": "Fair Split",
+      "body": "唔係遊戲，係尋晚真係用到嘅嘢：入賬單、揀貼士、揀幾多人，即刻計返個人畀幾多。\n\n唔使落 app，冇廣告，冇 wifi 都用得。\nquirky.gg/apps/split\n\n你試過最尷尬嘅夾錢場面係點嘅？",
+      "topicTag": "實用工具",
+      "clip": "clips-yue/split.mp4"
+    },
+    {
+      "id": "rewind",
+      "order": 16,
+      "title": "Rewind",
+      "body": "三件真事，一年連埋一齊。六次機會，有冷熱提示。\n\n今日條題由萊特兄弟講到我出世之後嘅嘢，我估錯咗成十一年咁滯。\nquirky.gg/apps/rewind\n\n邊一年你覺得自己一估就估中？",
+      "topicTag": "歷史",
+      "clip": "clips-yue/rewind.mp4"
+    },
+    {
+      "id": "atlas",
+      "order": 17,
+      "title": "Atlas",
+      "body": "淨係得個outline，冇名冇旗。167個國家入面揀，估錯就有距離同方向提示。\n\n今日第二次就中，開心到有啲誇張。\nquirky.gg/apps/atlas\n\n邊個國家嘅outline你唔使睇地圖都認得出？",
+      "topicTag": "地理",
+      "clip": "clips-yue/atlas.mp4"
+    },
+    {
+      "id": "stargaze",
+      "order": 18,
+      "title": "Stargaze",
+      "body": "一個星座，畫成星圖。六次機會，有半球、季節、神話提示。\n\n我識搵嘅淨係得獵戶座，其他真係唔識，玩完先發現自己幾廢。\nquirky.gg/apps/stargaze\n\n邊個星座你喺真正夜空度指到出嚟？",
+      "topicTag": "天文",
+      "clip": "clips-yue/stargaze.mp4"
+    },
+    {
+      "id": "reflex",
+      "order": 19,
+      "title": "Reflex",
+      "body": "見到綠燈就撳。五個回合，計返你平均反應時間，仲有等級由閃電到樹懶。\n\n我平均267毫秒，得個「幾好」冇「閃電」，我揀咗覺得唔忿氣。\nquirky.gg/apps/reflex\n\n你平均幾多？個等級有冇串到你？",
+      "topicTag": "反應遊戲",
+      "clip": "clips-yue/reflex.mp4"
+    }
+  ],
+  "brandZh": "奇趣"
+}

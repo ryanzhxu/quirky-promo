@@ -1,0 +1,12 @@
+# Derived captures and renders. Reproducible from record-*.js + compose-app.sh,
+# and the shipped clips are served from the R2 bucket quirky-promo
+# (https://promo.quirky.gg), which is the source of truth for delivery.
+node_modules/
+raw/
+raw-yue/
+out/
+out45*/
+portfolio/
+*.mp4
+*.webm
+.DS_Store

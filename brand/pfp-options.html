@@ -1,0 +1,56 @@
+<html><head><style>
+ @import url('https://fonts.googleapis.com/css2?family=Inter:wght@700;900&display=swap');
+ body{margin:0;background:#15161c;font-family:Inter,-apple-system,system-ui,sans-serif}
+ .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:34px;padding:40px}
+ .cell{text-align:center}
+ .av{width:300px;height:300px;border-radius:50%;overflow:hidden;position:relative;
+     background:radial-gradient(circle at 50% 45%,#1b1930 0%,#0b0d14 62%);
+     display:flex;align-items:center;justify-content:center}
+ .lab{color:#9aa3b8;font-size:19px;font-weight:700;margin-top:14px}
+ .num{color:#fff;font-size:23px;font-weight:900}
+ .disc{width:170px;height:170px;border-radius:50%;
+   background:radial-gradient(circle at 34% 30%,#ede9ff 0%,#8b5cf6 46%,#6d28d9 100%);
+   box-shadow:0 0 60px rgba(139,92,246,.7)}
+ .tiles{display:flex;gap:11px}
+ .t{width:44px;height:44px;border-radius:9px}
+ .g{background:#5ac85a}.y{background:#c9b458}.d{background:#3a3d47}
+ .g2{display:grid;grid-template-columns:1fr 1fr;gap:16px;font-size:62px;line-height:1}
+ .qr{font-size:112px;font-weight:900;letter-spacing:-4px;
+   background:linear-gradient(135deg,#c4b5fd,#7dd3fc);-webkit-background-clip:text;color:transparent}
+ svg{filter:drop-shadow(0 0 46px rgba(139,92,246,.6))}
+ .stack{display:flex;flex-direction:column;align-items:center;gap:22px}
+</style></head><body><div class="grid">
+
+<div class="cell"><div class="av"><div class="disc"></div></div>
+  <div class="num">1</div><div class="lab">Disc — pure brand</div></div>
+
+<div class="cell"><div class="av"><svg width="190" height="190" viewBox="0 0 100 100">
+  <defs><linearGradient id="a" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient></defs>
+  <circle cx="50" cy="48" r="30" fill="none" stroke="url(#a)" stroke-width="11"/>
+  <line x1="60" y1="60" x2="80" y2="82" stroke="url(#a)" stroke-width="11" stroke-linecap="round"/></svg></div>
+  <div class="num">2</div><div class="lab">Q monogram</div></div>
+
+<div class="cell"><div class="av"><div class="tiles"><i class="t g"></i><i class="t y"></i><i class="t d"></i><i class="t g"></i><i class="t d"></i></div></div>
+  <div class="num">3</div><div class="lab">Daily puzzle tiles</div></div>
+
+<div class="cell"><div class="av"><div class="g2"><span>✈️</span><span>🌆</span><span>📈</span><span>🌙</span></div></div>
+  <div class="num">4</div><div class="lab">Game grid</div></div>
+
+<div class="cell"><div class="av"><div class="disc" style="display:flex;align-items:center;justify-content:center">
+  <div style="width:0;height:0;border-left:56px solid #0b0d14;border-top:36px solid transparent;border-bottom:36px solid transparent;margin-left:14px"></div></div></div>
+  <div class="num">5</div><div class="lab">Play disc</div></div>
+
+<div class="cell"><div class="av"><svg width="200" height="200" viewBox="0 0 100 100">
+  <defs><linearGradient id="b" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#c4b5fd"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient></defs>
+  <path d="M50 20 A30 30 0 1 1 24 35" fill="none" stroke="url(#b)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M50 6 L50 33 L30 20 Z" fill="url(#b)"/></svg></div>
+  <div class="num">6</div><div class="lab">Another round</div></div>
+
+<div class="cell"><div class="av"><div class="stack"><div class="disc" style="width:120px;height:120px"></div>
+  <div class="tiles"><i class="t g" style="width:34px;height:34px"></i><i class="t y" style="width:34px;height:34px"></i><i class="t d" style="width:34px;height:34px"></i></div></div></div>
+  <div class="num">7</div><div class="lab">Disc + tiles</div></div>
+
+<div class="cell"><div class="av"><div class="qr">QR</div></div>
+  <div class="num">8</div><div class="lab">QR lettermark</div></div>
+
+</div></body></html>
